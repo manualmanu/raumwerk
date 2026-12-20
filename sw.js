@@ -1,4 +1,4 @@
-const VERSION="691e343d0d55bf53", ASSETS=["index.html","planer.js","style.css","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","THREE-LICENSE.txt"];
+const VERSION="c4968808a44eaa78", ASSETS=["index.html","planer.js","style.css","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","THREE-LICENSE.txt"];
 // VERSION and ASSETS are supplied by build.js.
 const base=self.registration.scope
 const prefix='raumwerk:'+base+':'

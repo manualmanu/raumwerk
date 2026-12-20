@@ -156,6 +156,40 @@ header:has(#preview:not([hidden])) :is(#designs,#saved,.sep){display:none!import
 #content summary{cursor:pointer;padding:6px 0}
 @media(max-width:940px){header:has(#preview:not([hidden])) :is(strong,#photos){display:none}#previewName{max-width:19vw}}
 @media(max-width:600px){#previewName{display:none}header:has(#preview:not([hidden])) #shot{display:none}}
+#catalog .size{font-size:11px;line-height:1.6;color:#475950;letter-spacing:-.15px;white-space:nowrap}
+#catalog button{gap:2px}
+#catalog small,#inspector small,#inspector label{color:#53645d}
+#moves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+#inspector #moves button{flex-direction:column;gap:2px;min-height:48px;padding:3px 0;background:#edf3ef;color:#175745;font-weight:600;font-size:12px}
+#moves b{font-size:18px;line-height:1}
+#inspector #moves button:active{background:#cde3da}
+#inspector #centerTV{width:100%;background:#eef3ef;margin-bottom:8px}
+#inspector #delete{color:#983b26}
+#status{padding:7px 10px;font-weight:600}
+#inspector{box-shadow:0 8px 28px #253f371c,0 0 0 1px #1e473314}
+:focus-visible{outline:3px solid #16765f;outline-offset:2px}
+button:disabled:active{transform:none}
+@media(hover:none){#catalog button:hover{background:#f6f6f3}#catalog button:active{background:#d9ece2}}
+@media(prefers-reduced-motion:reduce){button,#stick{transition:none}button:active{transform:none}}
+/* Keep the centre of the floor plan clear in portrait orientation. */
+@media(any-pointer:coarse) and (orientation:portrait) and (min-width:700px){
+ #inspector,#inspector.west{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:20px;align-content:start;align-items:center;left:12px;right:12px;top:auto;bottom:max(12px,var(--safe-bottom));width:auto;max-height:36%;padding:12px 18px}
+ #inspector>.row:first-child{grid-column:1/-1;margin:0}
+ #inspector>label{grid-column:1;grid-row:2}
+ #inspector>small:first-of-type{grid-column:1;grid-row:3}
+ #inspector>.row:has(input[type=number]){grid-column:1;grid-row:4/7;align-self:start}
+ #inspector>#colors{grid-column:2;grid-row:2}
+ #inspector>.row:has(#rotate){grid-column:2;grid-row:3/5}
+ #inspector #status{grid-column:2;grid-row:5}
+ #inspector #moveHint{grid-column:2;grid-row:6}
+ #inspector #moves{grid-column:2;grid-row:7}
+ #inspector #centerTV{grid-column:1;grid-row:7}
+ #inspector .row,#inspector small{margin:3px 0}
+ #inspector #model{width:100%;margin:3px 0}
+ section:has(#inspector:not([hidden])) :is(#info,#zoom){bottom:calc(36% + max(18px,var(--safe-bottom)))}
+}
+
+
 
 
 
