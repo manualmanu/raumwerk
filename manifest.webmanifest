@@ -1,0 +1,15 @@
+{
+ "name":"Raumwerk – Wohnungsplaner",
+ "short_name":"Raumwerk",
+ "lang":"de-CH",
+ "id":"./",
+ "scope":"./",
+ "start_url":"./",
+ "display":"standalone",
+ "theme_color":"#176755",
+ "background_color":"#f2f2ee",
+ "icons":[
+  {"src":"icon-192.png","type":"image/png","sizes":"192x192"},
+  {"src":"icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}
+ ]
+}
