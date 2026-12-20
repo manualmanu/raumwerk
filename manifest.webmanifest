@@ -1,7 +1,7 @@
 {
- "name":"Raumwerk – Wohnungsplaner",
+ "name":"Raumwerk – Apartment Planner",
  "short_name":"Raumwerk",
- "lang":"de-CH",
+ "lang":"en",
  "id":"./",
  "scope":"./",
  "start_url":"./",
