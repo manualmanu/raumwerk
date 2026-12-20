@@ -134,6 +134,18 @@ aside{gap:12px}
  #catalog img{height:84px}
  #catalog small{font-size:12px}
 }
+#designs{background:#edf4ef;color:var(--green);min-height:42px}
+#current{max-width:14vw;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;font-weight:400}
+dialog:has(#designList){width:min(410px,94vw)}
+#content #designList{width:100%;min-height:44px;font-size:16px}
+#content .designActions{display:flex;gap:6px;margin:6px 0;flex-wrap:wrap}
+.designActions button{min-height:44px;flex:1;background:#eef3f0}
+.designActions .primary{background:var(--green)}
+#removeDesign{color:#a23e29}
+#designMessage{margin:12px 0 0;font-size:13px}
+#saved.failed{display:block;color:#a23e29}
+@media(max-width:540px){header strong{font-size:0;gap:0}header #designs span{display:inline}#saved.failed{position:absolute;top:60px;background:white;z-index:6}}
+@media(max-width:370px){header #designs span{display:none}}
 
 
 
