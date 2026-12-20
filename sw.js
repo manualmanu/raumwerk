@@ -1,4 +1,4 @@
-const VERSION="eebb582cc36b5a34", ASSETS=["index.html","planer.js","style.css","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","THREE-LICENSE.txt"];
+const VERSION="32b48355f62f9856", ASSETS=["index.html","planer.js","style.css","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","THREE-LICENSE.txt"];
 // VERSION and ASSETS are supplied by build.js.
 const base=self.registration.scope
 const prefix='raumwerk:'+base+':'
@@ -7,6 +7,7 @@ const shell=new Set(ASSETS.map(path=>new URL(path,base).href))
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
  await cache.addAll([...shell].map(url=>new Request(url,{cache:'reload'})))
+ await self.skipWaiting()
 })()))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  for(const name of await caches.keys())if(name.startsWith(prefix)&&name!==cacheName)await caches.delete(name)

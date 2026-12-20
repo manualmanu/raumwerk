@@ -7,9 +7,10 @@
 <button id="undo" title="Undo" data-i="undo"></button><button id="redo" title="Redo" data-i="redo"></button><span class="sep"></span>
 <button class="primary" id="shot"><i data-i="download"></i><span>Save image</span></button></header>
 <main>
-<aside><div class="row"><h2>Furniture</h2><button data-i="close" id="closeLib" title="Close"></button></div>
+<aside><div class="row"><h2>Furniture</h2><small id="count"></small><button data-i="close" id="closeLib" title="Close"></button></div>
 <label class="search"><i data-i="search"></i><input id="search" placeholder="Search furniture" type="search" aria-label="Search furniture"></label>
-<div id="catalog"></div>
+<select id="category" aria-label="Furniture type"><option value="">All furniture</option></select>
+<div id="catalog"></div><small id="nothing" hidden>No matching furniture. Try another search or category.</small>
 <button id="settings"><i data-i="settings"></i>Room settings</button></aside>
 <section>
 <div id="stage"></div>
