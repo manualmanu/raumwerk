@@ -146,6 +146,17 @@ dialog:has(#designList){width:min(410px,94vw)}
 #saved.failed{display:block;color:#a23e29}
 @media(max-width:540px){header strong{font-size:0;gap:0}header #designs span{display:inline}#saved.failed{position:absolute;top:60px;background:white;z-index:6}}
 @media(max-width:370px){header #designs span{display:none}}
+#preview{display:flex;align-items:center;gap:6px}
+#previewName{max-width:24vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header:has(#preview:not([hidden])) :is(#designs,#saved,.sep){display:none!important}
+#preview button{min-height:44px}
+#linkBox{width:100%;padding:11px;border:1px solid #b0c8be;border-radius:8px;font-size:16px;margin:8px 0}
+#content .designActions button{white-space:nowrap}
+#content details{margin:12px 0;color:#53645d}
+#content summary{cursor:pointer;padding:6px 0}
+@media(max-width:940px){header:has(#preview:not([hidden])) :is(strong,#photos){display:none}#previewName{max-width:19vw}}
+@media(max-width:600px){#previewName{display:none}header:has(#preview:not([hidden])) #shot{display:none}}
+
 
 
 
