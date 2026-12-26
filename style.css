@@ -166,6 +166,9 @@ header:has(#preview:not([hidden])) :is(#designs,#saved,.sep){display:none!import
 #inspector #centerTV{width:100%;background:#eef3ef;margin-bottom:8px}
 #inspector #delete{color:#983b26}
 #status{padding:7px 10px;font-weight:600}
+#inspector #solid{display:flex;align-items:center;gap:8px;min-height:32px;margin-bottom:8px;font-size:13px;color:#304842;cursor:pointer}
+#solid input{width:18px;height:18px;margin:0;accent-color:#125b4c}
+#status.note{color:#7a4a10;background:#faf0dc}
 #inspector{box-shadow:0 8px 28px #253f371c,0 0 0 1px #1e473314}
 :focus-visible{outline:3px solid #16765f;outline-offset:2px}
 button:disabled:active{transform:none}
@@ -183,7 +186,8 @@ button:disabled:active{transform:none}
  #inspector #status{grid-column:2;grid-row:5}
  #inspector #moveHint{grid-column:2;grid-row:6}
  #inspector #moves{grid-column:2;grid-row:7}
- #inspector #centerTV{grid-column:1;grid-row:7}
+ #inspector #solid{grid-column:1;grid-row:7;margin:0}
+ #inspector #centerTV{grid-column:1;grid-row:8}
  #inspector .row,#inspector small{margin:3px 0}
  #inspector #model{width:100%;margin:3px 0}
  section:has(#inspector:not([hidden])) :is(#info,#zoom){bottom:calc(36% + max(18px,var(--safe-bottom)))}
